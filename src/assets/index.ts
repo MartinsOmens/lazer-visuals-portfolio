@@ -25,16 +25,16 @@ import catalogue12 from "@/src/images/catalogue/cat-12.jpg";
 import aboutMe from "@/src/images/hero/about-me.png";
 
 //GALLERY
-import photo1 from "@/src/images/gallery/photo-01.webp";
-import photo2 from "@/src/images/gallery/photo-02.jpg";
-import photo3 from "@/src/images/gallery/photo-03.jpg";
-import photo4 from "@/src/images/gallery/photo-04.jpg";
+import photo7 from "@/src/images/gallery/photo-01.webp";
+import photo8 from "@/src/images/gallery/photo-02.jpg";
+import photo9 from "@/src/images/gallery/photo-03.jpg";
+import photo10 from "@/src/images/gallery/photo-04.jpg";
 import photo5 from "@/src/images/gallery/photo-05.jpg";
 import photo6 from "@/src/images/gallery/photo-06.jpg";
-import photo7 from "@/src/images/gallery/photo-07.webp";
-import photo8 from "@/src/images/gallery/photo-08.webp";
-import photo9 from "@/src/images/gallery/photo-09.webp";
-import photo10 from "@/src/images/gallery/photo-10.jpg";
+import photo1 from "@/src/images/gallery/photo-07.webp";
+import photo2 from "@/src/images/gallery/photo-08.webp";
+import photo3 from "@/src/images/gallery/photo-09.webp";
+import photo4 from "@/src/images/gallery/photo-10.jpg";
 import phot011 from "@/src/images/gallery/photo-11.jpg";
 import photo12 from "@/src/images/gallery/photo-12.jpg";
 
