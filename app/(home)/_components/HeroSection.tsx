@@ -94,7 +94,7 @@ export default function HeroSection() {
               href="/contact"
               className="inline-flex items-center gap-3 rounded-full border border-white/25 px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-black"
             >
-              Let's Work Together
+              Let&apos;s Work Together
             </Link>
           </div>
         </div>

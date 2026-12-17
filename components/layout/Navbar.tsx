@@ -71,7 +71,7 @@ export default function Navbar() {
                 : "border border-white/30 text-white hover:border-[#FF573D] hover:bg-[#FF573D]"
             }`}
           >
-            Let's Talk
+            Let&apos;s Talk
           </Link>
         </div>
 
@@ -120,7 +120,7 @@ export default function Navbar() {
             onClick={() => setMenuOpen(false)}
             className="rounded-full bg-[#FF573D] px-8 py-4 font-semibold text-white"
           >
-            Let's Talk
+            Let&apos;s Talk
           </Link>
         </div>
       </nav>

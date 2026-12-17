@@ -1,5 +1,7 @@
 import { Icon } from "@iconify/react";
 
+const currentYear = new Date().getFullYear();
+
 const socialLinks = [
   {
     name: "Instagram",
@@ -57,7 +59,7 @@ export default function Footer() {
               target={social.name === "Email" ? undefined : "_blank"}
               rel={social.name === "Email" ? undefined : "noopener noreferrer"}
               aria-label={social.name}
-              className="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/10 text-gray-300 backdrop-blur-sm transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-orange-500/40 hover:bg-orange-500 hover:text-white hover:shadow-lg hover:shadow-orange-500/20"
+              className="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/10 text-gray-300 backdrop-blur-sm transition-all duration-300 ease-in-out hover:-translate-y-1  hover:bg-[#e94830] hover:text-white hover:shadow-lg hover:shadow-orange-500/20"
             >
               <Icon icon={social.icon} width={21} height={21} />
             </a>
@@ -65,7 +67,7 @@ export default function Footer() {
         </div>
 
         <p className="mt-6 text-xs text-gray-400">
-          © {new Date().getFullYear()} Lazer Visuals. All rights reserved.
+          © {currentYear} Lazer Visuals. All rights reserved.
         </p>
       </div>
     </footer>
