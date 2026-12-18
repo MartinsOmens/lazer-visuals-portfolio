@@ -34,7 +34,7 @@ const socialLinks = [
 export default function Footer() {
   return (
     <footer
-      className="relative mt-0 flex min-h-62.5 items-end justify-center bg-cover bg-center px-4 pb-8"
+      className="relative mt-0 flex min-h-62.5 items-end justify-center bg-cover bg-center px-4"
       style={{
         backgroundImage: "url('/images/footer-bg.jpg')",
       }}
