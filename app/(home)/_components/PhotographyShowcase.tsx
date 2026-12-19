@@ -7,32 +7,32 @@ const collections = [
     category: "Portraits",
     title: "Authentic Portrait Photography",
     image: Assets.feature1,
-    href: "/gallery?category=portraits",
+    href: "/gallery#portraits",
   },
   {
     category: "Creative",
     title: "Creative & Artistic Stories",
     image: Assets.feature2,
-    href: "/gallery?category=creative",
+    href: "/gallery#creative",
   },
   {
     category: "Street",
     title: "People & Street Photography",
     image: Assets.feature3,
-    href: "/gallery?category=street",
+    href: "/gallery#street",
   },
 ];
 
 export default function PhotographyShowcase() {
   return (
     <section className="relative">
-      {/* Dark background behind the cards */}
+      {/* Dark Background */}
       <div className="absolute inset-x-0 top-0 h-16 bg-[#080A0D] sm:h-48" />
 
-      {/* White background */}
+      {/* White Background */}
       <div className="absolute inset-0 -z-10 bg-white" />
 
-      {/* Photography cards */}
+      {/* Photography Cards */}
       <div className="relative z-10 mx-auto mt-16 grid max-w-7xl grid-cols-1 gap-6 px-6 sm:-mt-20 sm:grid-cols-2 md:-mt-15 md:px-12 lg:grid-cols-3 lg:px-16">
         {collections.map((item) => (
           <Link
@@ -48,10 +48,10 @@ export default function PhotographyShowcase() {
               className="object-cover transition-transform duration-700 group-hover:scale-105"
             />
 
-            {/* Cinematic image overlay */}
+            {/* Cinematic Overlay */}
             <div className="absolute inset-0 bg-linear-to-t from-black/85 via-black/20 to-black/10 transition-all duration-300 group-hover:from-black/90" />
 
-            {/* Card content */}
+            {/* Card Content */}
             <div className="absolute inset-x-0 bottom-0 p-6 text-white sm:p-8">
               <span className="text-xs font-medium text-white/80">
                 {item.category}
