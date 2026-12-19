@@ -1,29 +1,3 @@
-// import { notFound } from "next/navigation";
-// import { collections } from "../_data/Collection";
-// import CollectionDetail from "../_components/CollectionDetail";
-
-// interface Props {
-//   params: Promise<{
-//     collection: string;
-//   }>;
-// }
-
-// export function generateStaticParams() {
-//   return collections.map(({ slug }) => ({ collection: slug }));
-// }
-
-// export default async function CollectionPage({ params }: Props) {
-//   const { collection: slug } = await params;
-
-//   const selectedCollection = collections.find((item) => item.slug === slug);
-
-//   if (!selectedCollection) {
-//     notFound();
-//   }
-
-//   return <CollectionDetail collection={selectedCollection} />;
-// }
-
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { collections } from "../_data/Collection";
