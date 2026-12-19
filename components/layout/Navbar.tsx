@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 const navigation = [
   { name: "Home", href: "/" },
   { name: "Gallery", href: "/gallery" },
-  { name: "Contact", href: "/contact" },
+  { name: "Contact", href: "/contact-us" },
 ];
 
 export default function Navbar() {
@@ -64,7 +64,7 @@ export default function Navbar() {
           ))}
 
           <Link
-            href="/contact"
+            href="/contact-us#contact-form"
             className={`rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300 ${
               scrolled
                 ? "bg-[#FF573D] text-white hover:bg-[#e94830]"
@@ -116,7 +116,7 @@ export default function Navbar() {
           ))}
 
           <Link
-            href="/contact"
+            href="/contact-us#contact-form"
             onClick={() => setMenuOpen(false)}
             className="rounded-full bg-[#FF573D] px-8 py-4 font-semibold text-white"
           >
