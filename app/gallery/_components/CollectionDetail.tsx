@@ -50,7 +50,6 @@ export default function CollectionDetail({
             href="/gallery"
             className="mb-10 inline-flex items-center gap-2 text-sm font-medium text-white/50 transition-colors hover:text-[#FF573D]"
           >
-           
             <Icon icon="akar-icons:arrow-left" width={20} height={20} />
             Back to all collections
           </Link>
