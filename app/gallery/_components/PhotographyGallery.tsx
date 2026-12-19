@@ -5,6 +5,7 @@ import Image from "next/image";
 import Lightbox, { type Slide } from "yet-another-react-lightbox";
 import "yet-another-react-lightbox/styles.css";
 import { collections } from "../_data/Collection";
+import Link from "next/link";
 
 export default function PhotographyGallery() {
   const [isOpen, setIsOpen] = useState(false);
@@ -64,14 +65,26 @@ export default function PhotographyGallery() {
                     </p>
                   </div>
 
-                  <span className="text-sm font-medium text-black/40">
-                    0{index + 1} / 03
-                  </span>
+                  <div className="flex items-center gap-6">
+                    <span className="text-sm font-medium text-black/40">
+                      0{index + 1} / 03
+                    </span>
+
+                    <Link
+                      href={`/gallery/${collection.slug}`}
+                      className="group inline-flex items-center gap-2 text-sm font-semibold text-[#ef5545] transition-colors hover:text-black"
+                    >
+                      View All
+                      <span className="transition-transform duration-300 group-hover:translate-x-1">
+                        →
+                      </span>
+                    </Link>
+                  </div>
                 </div>
 
                 {/* Collection Images */}
                 <div className="grid auto-rows-37.5 grid-cols-2 grid-flow-dense gap-3 sm:auto-rows-50 md:grid-cols-4 md:auto-rows-47.5">
-                  {collection.images.map((image, imageIndex) => (
+                  {collection.images.slice(0, 5).map((image, imageIndex) => (
                     <div
                       key={imageIndex}
                       className={`group relative overflow-hidden bg-[#eee] ${image.span}`}

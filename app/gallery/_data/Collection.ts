@@ -3,17 +3,16 @@ import { galleryImages, catalogueImages } from "@/src/assets";
 export const collections = [
   {
     id: "portraits",
+    slug: "portraits",
     category: "Portraits",
     title: "Authentic Portrait Photography",
     description:
       "Real expressions, genuine emotions, and timeless portraits that capture the personality behind every face.",
 
     images: [
-    
-       {
-        src: catalogueImages[2],
+      {
+        src: catalogueImages[0],
         alt: "Lifestyle portrait photography",
-        
         span: "md:col-span-2 md:row-span-2",
       },
       {
@@ -32,7 +31,7 @@ export const collections = [
         span: "",
       },
       {
-        src: catalogueImages[0],
+        src: catalogueImages[2],
         alt: "Professional portrait photography",
         span: "",
       },
@@ -41,7 +40,7 @@ export const collections = [
         alt: "Portrait session photography",
         span: "",
       },
-        {
+      {
         src: galleryImages[0],
         alt: "Portrait photography collection",
         span: "md:col-span-2",
@@ -56,6 +55,7 @@ export const collections = [
 
   {
     id: "creative",
+    slug: "creative",
     category: "Creative",
     title: "Creative & Artistic Stories",
     description:
@@ -107,6 +107,7 @@ export const collections = [
 
   {
     id: "street",
+    slug: "street",
     category: "Street",
     title: "People & Street Photography",
     description:
